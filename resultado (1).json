@@ -1,0 +1,20 @@
+[
+  {
+    "nome": "João Silva",
+    "conta": "1234-5",
+    "cartao": "1234 5678 9012 3456",
+    "mensagem": "Olá, João Silva! Sua conta 1234-5 está ativa. Aproveite nossas ofertas exclusivas para clientes Santander!"
+  },
+  {
+    "nome": "Maria Santos",
+    "conta": "5678-9",
+    "cartao": "9876 5432 1098 7654",
+    "mensagem": "Olá, Maria Santos! Sua conta 5678-9 está ativa. Aproveite nossas ofertas exclusivas para clientes Santander!"
+  },
+  {
+    "nome": "Pedro Souza",
+    "conta": "9012-3",
+    "cartao": "1111 2222 3333 4444",
+    "mensagem": "Olá, Pedro Souza! Sua conta 9012-3 está ativa. Aproveite nossas ofertas exclusivas para clientes Santander!"
+  }
+]
